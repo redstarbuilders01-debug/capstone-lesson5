@@ -1,0 +1,30 @@
+body{
+    background-color: none;         
+ }
+.navbar{
+    display: flex;
+    justify-content:center;
+    gap: 10px;
+    padding-left: 20px;
+    background-color:honeydew;
+    font-weight: bolder;
+    border-radius:1px;
+    content: icon;
+            }
+.navbar a{
+    border-radius: 50px;
+    text-align: center;
+    background-color:blue;
+    display:inline-flex;
+    padding: 15px 25px;
+    justify-content: center;
+    transition:  all 0.4 ease;
+     box-shadow:inset;
+     text-decoration: solid;
+     color:aliceblue;
+     
+ }
+.navbar a:hover{
+    color:black;
+    transform: translate(-5px);
+}
